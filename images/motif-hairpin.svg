@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 320">
+  <g fill="none" stroke-linecap="round">
+    <!-- stem-loop backbone (coral, echoing the lab logo) -->
+    <path d="M56 306 C62 258 58 214 62 166 C65 128 60 106 66 90 A36 40 0 1 1 134 90 C140 106 135 128 138 166 C142 214 138 258 144 306"
+          stroke="#D0483B" stroke-width="15"/>
+    <!-- base-pair rungs: purple / yellow / blue / green -->
+    <path d="M70 126 H130" stroke="#9B66C9" stroke-width="11"/>
+    <path d="M70 166 H130" stroke="#C99A0F" stroke-width="11"/>
+    <path d="M70 206 H130" stroke="#4A78D6" stroke-width="11"/>
+    <path d="M70 246 H130" stroke="#5BA860" stroke-width="11"/>
+  </g>
+</svg>
